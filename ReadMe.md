@@ -1,5 +1,5 @@
 # 💫 About Me:
-Sou estudante de programação.
+Graduando em Licenciatura em Matemática (UNIVESP) | Aplicando fundamentos matemáticos e Cálculo ao estudo de Machine Learning com Python.
 
 
 ## 🌐 Socials:
